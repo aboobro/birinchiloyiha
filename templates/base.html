@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset="UTF-8">
+    <title>o'tish payti</title>
+</head>
+<body>
+    <header>
+        <a href="{% url 'homepage' %}">asosiy menyu</a>
+        <a href="{% url 'about' %}">sayt haqida ma'lumot</a>
+        <a href="{% url 'owner' %}">sayt yaratuvchisi</a>
+    </header>
+
+{% block content %} 
+{% endblock content %}
+
+</body>
+</html>
